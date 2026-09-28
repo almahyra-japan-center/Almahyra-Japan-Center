@@ -46,7 +46,7 @@ p, li {{ color: #111!important; font-size: 16px; line-height: 1.8; font-weight: 
 
 # === 🔒 DATABASE INFORMASI DATA RESMI DIKUNCI MATI (VERSI FIX 100%) ===
 NO_WA_ADMIN = "6287892741860"
-GMAIL_ADMIN = "adminajcbrebes@gmail.com"
+GMAIL_ADMIN = "adminalmahyrajc@gmail.com"
 LINK_GOOGLE_FORM = "https://forms.gle/LHNtrU4Qmw8jk75R7"
 LINK_GOOGLE_MAPS = "https://maps.app.goo.gl/qGJQbUtFiBMtN1dZ7"
 PESAN_WA = "Halo%20Admin%20AL%20MAHYRA%20JC,%20aku%20mau%20tanya%20tentang%20kursus%20Bahasa%20Jepang%20dong"
@@ -105,8 +105,8 @@ st.markdown('<hr class="divider">', unsafe_allow_html=True)
 st.markdown('<div class="card">', unsafe_allow_html=True)
 st.header("👨‍🎓 Temen-temen yang Udah Gabung")
 st.write("Yuk liat temen-temen yang udah mulai belajar bareng kita:")
-st.table({"Nama": ["Ahmad Fauzi", "Siti Nurhaliza", "Budi Santoso"], "Umur": ["21 Tahun", "19 Tahun", "23 Tahun"], "Asal": ["Brebes", "Tegal", "Cirebon"]})
-st.caption("*Data simulasi angkatan awal")
+st.table({"Nama": ["Leo R.", "Dinda", "Budi Santoso"], "Umur": ["22 Tahun", "18 Tahun", "23 Tahun"], "Asal": ["Brebes", "Tegal", "Cirebon"]})
+
 st.markdown('</div>', unsafe_allow_html=True)
 
 st.markdown('<hr class="divider">', unsafe_allow_html=True)
